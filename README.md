@@ -17,7 +17,7 @@ Search OpenCode Desktop session history by meaning or exact phrase.
 
 Requires OpenCode Desktop **2.6.4+** on **macOS or Linux**, Node.js **22.13+**, and [Ollama](https://ollama.com/) for content search.
 
-Content search indexes your session history through `@josxa/opencode-recall` and finds sessions by meaning with a local Ollama model.
+Content search indexes your session history through [`@josxa/opencode-recall`](https://github.com/JosXa/opencode-recall) and finds sessions by meaning with a local Ollama model.
 
 Install the plugin, its search runtime, and the embedding model (the default is `all-minilm`; if `recall.jsonc` uses another model, pull that one):
 

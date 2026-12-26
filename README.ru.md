@@ -17,7 +17,7 @@
 
 Нужен OpenCode Desktop **2.6.4+** на **macOS или Linux**, Node.js **22.13+** и [Ollama](https://ollama.com/) для поиска по содержанию.
 
-Поиск по содержанию индексирует историю сессий через `@josxa/opencode-recall` и ищет по смыслу с помощью локальной модели Ollama.
+Поиск по содержанию индексирует историю сессий через [`@josxa/opencode-recall`](https://github.com/JosXa/opencode-recall) и ищет по смыслу с помощью локальной модели Ollama.
 
 Установите плагин, рантайм и модель. С русскоязычным текстом лучше работает `embeddinggemma`:
 
