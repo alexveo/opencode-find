@@ -1,0 +1,32 @@
+{
+  "name": "opencode-find",
+  "version": "0.1.0",
+  "description": "Search OpenCode Desktop session history by meaning or exact phrase",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexveo/opencode-find.git"
+  },
+  "homepage": "https://github.com/alexveo/opencode-find#readme",
+  "bugs": {
+    "url": "https://github.com/alexveo/opencode-find/issues"
+  },
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "helper:embed": "node scripts/embed-helper.mjs",
+    "test": "node test/run.cjs && node test/helper-phrase.cjs && node test/dictation.cjs && node test/package.cjs",
+    "test:real": "node test/real.cjs",
+    "pack:check": "npm pack --dry-run --json"
+  }
+}

@@ -1,0 +1,8 @@
+id = "opencode-find"
+name = "opencode-find"
+version = "0.1.0"
+contract = "1.22"
+description = "Search OpenCode Desktop session history by meaning or exact phrase"
+entry = "init.js"
+os = ["macos", "linux"]
+capabilities = ["process"]
